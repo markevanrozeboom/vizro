@@ -4,7 +4,7 @@ annotated-types==0.7.0
     # via pydantic
 autoflake==2.3.1
     # via vizro
-black==25.12.0
+black==26.3.1
     # via vizro
 blinker==1.9.0
     # via flask
@@ -40,7 +40,7 @@ flask-caching==2.3.1
     # via vizro
 gunicorn==23.0.0
     # via -r requirements.in
-idna==3.11
+idna==3.15
     # via requests
 importlib-metadata==8.7.0
     # via dash
@@ -73,7 +73,7 @@ packaging==25.0
     #   vizro
 pandas==2.3.3
     # via vizro
-pathspec==0.12.1
+pathspec==1.1.1
     # via black
 platformdirs==4.5.1
     # via black
@@ -91,15 +91,13 @@ python-box==7.3.2
     # via vizro
 python-dateutil==2.9.0.post0
     # via pandas
-pytokens==0.3.0
+pytokens==0.4.1
     # via black
 pytz==2025.2
     # via pandas
-requests==2.32.5
+requests==2.33.0
     # via dash
 retrying==1.4.2
-    # via dash
-setuptools==80.9.0
     # via dash
 six==1.17.0
     # via python-dateutil
@@ -113,7 +111,7 @@ typing-inspection==0.4.2
     # via pydantic
 tzdata==2025.3
     # via pandas
-urllib3==2.6.2
+urllib3==2.7.0
     # via requests
 vizro==0.1.49
     # via -r requirements.in
